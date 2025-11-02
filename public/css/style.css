@@ -6,7 +6,7 @@ body {
   padding: 20px;
   border-radius: 10px;
 }
-#notes {
+.note {
   background: white;
   padding: 10px;
   margin-bottom: 10px;
