@@ -1,4 +1,4 @@
-body {
+/* body {
   font-family: Arial;
   max-width: 600px;
   margin: 40px auto;
@@ -14,4 +14,122 @@ body {
 }
 button {
   margin-top: 10px;
+} */
+
+/* ---------- General Layout ---------- */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  max-width: 700px;
+  margin: 40px auto;
+  background: #f0f4f8;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+/* ---------- Headings ---------- */
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+/* ---------- Form Styling ---------- */
+form {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+  margin-bottom: 20px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+/* ---------- Buttons ---------- */
+button {
+  background: #007bff;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+  margin-right: 8px;
+}
+
+button:hover {
+  background: #0056b3;
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+/* ---------- Notes Section ---------- */
+.note {
+  background: white;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.2s ease;
+}
+
+.note:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* ---------- Note Title ---------- */
+.note h3 {
+  margin: 0;
+  cursor: pointer;
+  color: #007bff;
+  font-size: 18px;
+  transition: color 0.2s ease;
+}
+
+.note h3:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+/* ---------- Note Content ---------- */
+.note p {
+  color: #333;
+  margin: 10px 0;
+  line-height: 1.5;
+  font-size: 15px;
+}
+
+/* ---------- Animation for Showing Content ---------- */
+.note div {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
