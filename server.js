@@ -5,7 +5,6 @@ const bodyParser = require("body-parser");
 const cors = require("cors");
 
 const app = express();
-const PORT = 3000;
 const DATA_FILE = path.join(__dirname, "data", "notes.json");
 
 app.use(cors());
@@ -47,6 +46,7 @@ app.delete("/api/notes/:id", (req, res) => {
   res.json({ message: "Note deleted" });
 });
 
-app.listen(PORT, () =>
-  console.log(`Server running on http://localhost:${PORT}`)
-);
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => {
+  console.log(`✅ Server running on port ${PORT}`);
+});
