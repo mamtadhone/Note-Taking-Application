@@ -1,57 +1,40 @@
-/* body {
-  font-family: Arial;
-  max-width: 600px;
-  margin: 40px auto;
-  background: #f5f5f5;
-  padding: 20px;
-  border-radius: 10px;
-}
-.note {
-  background: white;
-  padding: 10px;
-  margin-bottom: 10px;
-  border-radius: 5px;
-}
-button {
-  margin-top: 10px;
-} */
-
-/* ---------- General Layout ---------- */
 body {
+  background: #f0f2f5;
+}
+
+.noteBody {
   font-family: "Segoe UI", Arial, sans-serif;
   max-width: 700px;
   margin: 40px auto;
-  background: #f0f4f8;
+  background: #c2cbd5;
   padding: 30px;
   border-radius: 12px;
-  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 1);
 }
 
-/* ---------- Headings ---------- */
 h1 {
   text-align: center;
   color: #333;
   margin-bottom: 25px;
 }
 
-/* ---------- Form Styling ---------- */
 form {
   background: #ffffff;
   padding: 20px;
   border-radius: 10px;
-  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.5);
   margin-bottom: 20px;
+  text-align: center;
 }
 
 input,
 textarea {
-  width: 100%;
+  width: 96%;
   padding: 10px;
   margin: 8px 0;
   border: 1px solid #ddd;
   border-radius: 6px;
-  font-size: 14px;
-  transition: all 0.2s ease;
+  font-size: 16px;
 }
 
 input:focus,
@@ -61,20 +44,21 @@ textarea:focus {
   box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
 }
 
-/* ---------- Buttons ---------- */
 button {
-  background: #007bff;
+  background: #1963b3;
   color: white;
-  padding: 10px 16px;
+  font-size: 15px;
+  padding: 8px 16px;
   border: none;
   border-radius: 6px;
   cursor: pointer;
-  transition: background 0.2s ease, transform 0.1s ease;
-  margin-right: 8px;
 }
 
 button:hover {
-  background: #0056b3;
+  background: #8db5e2;
+  color: black;
+  font-weight: bold;
+  border: 1px solid black;
   transform: translateY(-1px);
 }
 
@@ -82,9 +66,9 @@ button:active {
   transform: translateY(1px);
 }
 
-/* ---------- Notes Section ---------- */
 .note {
   background: white;
+  text-align: center;
   padding: 15px;
   margin-bottom: 12px;
   border-radius: 10px;
@@ -93,16 +77,14 @@ button:active {
 }
 
 .note:hover {
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
 }
 
-/* ---------- Note Title ---------- */
 .note h3 {
   margin: 0;
   cursor: pointer;
-  color: #007bff;
-  font-size: 18px;
-  transition: color 0.2s ease;
+  color: #213b56;
+  font-size: 20px;
 }
 
 .note h3:hover {
@@ -110,17 +92,19 @@ button:active {
   text-decoration: underline;
 }
 
-/* ---------- Note Content ---------- */
 .note p {
   color: #333;
   margin: 10px 0;
   line-height: 1.5;
-  font-size: 15px;
+  font-size: 16px;
 }
 
-/* ---------- Animation for Showing Content ---------- */
+.note button {
+  margin: 0 10px;
+}
+
 .note div {
-  animation: fadeIn 0.3s ease-in-out;
+  animation: fadeIn 0.6s ease-in-out;
 }
 
 @keyframes fadeIn {

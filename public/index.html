@@ -7,19 +7,20 @@
     <link rel="stylesheet" href="./css/style.css" />
   </head>
   <body>
-    <form id="noteForm">
-      <input type="text" id="title" placeholder="Title" required />
-      <textarea
-        id="content"
-        required
-        placeholder="Write your note
-      ..."
-      ></textarea>
-      <button type="submit">Add Note</button>
-    </form>
+    <div class="noteBody">
+      <form id="noteForm">
+        <input type="text" id="title" placeholder="Title" required />
+        <textarea
+          id="content"
+          required
+          placeholder="Write your note..."
+        ></textarea>
+        <button type="submit">Add Note</button>
+      </form>
 
-    <div id="notes">My Notes</div>
+      <div id="notes">My Notes</div>
 
-    <script src="scripts/script.js"></script>
+      <script src="scripts/script.js"></script>
+    </div>
   </body>
 </html>
